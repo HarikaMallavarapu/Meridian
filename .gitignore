@@ -1,0 +1,13 @@
+node_modules
+.next
+out
+*.tsbuildinfo
+next-env.d.ts
+.DS_Store
+/raw/*.mov
+
+# personal Claude Code settings
+.claude/settings.local.json
+
+# private sites log (never published)
+docs/SITES-LOG.md
